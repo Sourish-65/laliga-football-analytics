@@ -1,0 +1,6 @@
+Model,Weight,Val_Accuracy,Val_LogLoss,Holdout_Accuracy,Holdout_LogLoss,Mean_4Yr_Accuracy,Mean_4Yr_LogLoss
+LogisticRegression_Min9,0.3,0.5518,0.9783,0.5263,0.9794,0.5454,0.9786
+HistGradientBoosting_69,0.25,0.5395,0.978,0.5474,0.9733,0.5414,0.9768
+PoissonGoalGLM_Core26,0.25,0.5456,0.9792,0.5342,0.972,0.5428,0.9774
+RandomForest_Core26,0.2,0.5456,0.9758,0.5316,0.9662,0.5421,0.9734
+Ensemble (LR + HistGB + PoissonGLM + RF),1.0,0.55,0.9741,0.5395,0.9697,0.5474,0.973
